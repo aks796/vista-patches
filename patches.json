@@ -45,20 +45,6 @@
       "source": "github.com/fishyitadaki/itadakivitaeng"
     },
     {
-      "id": "hakuouki-ssl-en",
-      "name": "English translation",
-      "author": "HakuoGakuen",
-      "summary": "Hakuouki SSL: Sweet School Life in English.",
-      "kind": "files",
-      "titles": ["PCSG00297"],
-      "recommended": false,
-      "version": "1.1.7",
-      "url": "https://github.com/HakuoGakuen/HakuoukiSSL/releases/download/v1.1.7/HakuoGakuen.Otogelib.Hakuoki_SSL_English_Patch_v1.1.7z",
-      "size": 250572939,
-      "sha256": "e41877c3640108d236c7e275c81f36708a12cc8ad1a75228fdad6bc5d64aab8c",
-      "source": "github.com/HakuoGakuen/HakuoukiSSL"
-    },
-    {
       "id": "desire-remaster-en",
       "name": "English translation",
       "author": "fiksr",
